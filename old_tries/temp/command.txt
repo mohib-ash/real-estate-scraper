@@ -1,0 +1,12 @@
+/mnt/g/Netsol/Env/bin/python /mnt/g/Netsol/Day13/try_4.py --urls-file /mnt/g/Netsol/Day13/urls.txt --save-raw-html --export-observations-csv /mnt/g/Netsol/Day13/data/observations.csv
+
+
+
+
+python3 try_4.py \
+  --concurrency 1 \
+  --max-discovery-seeds 1 \
+  --max-requests 10 \
+  --db-path data/uae_properties_v5_14.sqlite3 \
+  --csv-path data/uae_properties_v5_14.csv \
+  --export-observations-csv data/observations_v5_14.csv

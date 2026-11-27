@@ -1,0 +1,428 @@
+[
+    {
+        "listing_id": "309535",
+        "title": "Villa in Meydan, Dubai, UAE",
+        "listing_url": "https://emirates.estate/property/o309535/",
+        "property_type": "Villa",
+        "listing_type": "For Sale",
+        "price": 5500000.0,
+        "currency": "AED",
+        "bedrooms": "6",
+        "bedroom_type": "Private",
+        "bathrooms": "9",
+        "area": 1575.0,
+        "area_unit": "m²",
+        "location": "Meydan, Dubai",
+        "city": "Dubai",
+        "community": "Mohammad Bin Rashid Boulevard",
+        "address": "",
+        "latitude": null,
+        "longitude": null,
+        "description": "Most Luxurious Mansion on Crystal Lagoon by Sobha located in Sobha Hartland II which is 7 minutes from downtown area and facing Ras Al Khor road. 6 BR Mega villas that Provide the best quality terms in Dubai with luxury standards in the top community in UAE. Enjoy the offerings of this gated community for a comfortable high end life style with the lush greenery forest living.",
+        "raw_source_text": "",
+        "agent_name": "Modern Standards Real Estate LLC",
+        "agency_name": "Modern Standards Real Estate LLC",
+        "phone_number": "",
+        "email": "",
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": [
+            {
+                "name": "ID",
+                "value": "309535"
+            },
+            {
+                "name": "Completion Date",
+                "value": "II quarter, 2026"
+            },
+            {
+                "name": "Living Space",
+                "value": "1575 m²"
+            }
+        ]
+    },
+    {
+        "listing_id": "372456",
+        "title": "Apartment in 360 RIVERSIDE CRESCENT in Nadd Al Sheba, Dubai, UAE",
+        "listing_url": "https://emirates.estate/property/o372456/",
+        "property_type": "Apartment",
+        "listing_type": "Sale",
+        "price": 2331456.0,
+        "currency": "AED",
+        "bedrooms": "1",
+        "bedroom_type": "Entire place",
+        "bathrooms": "1",
+        "area": 90.25,
+        "area_unit": "sq.m.",
+        "location": "Nadd Al Sheba, Dubai, UAE",
+        "city": "Dubai",
+        "community": "Nadd Al Sheba",
+        "address": "360 Riverside Crescent - Sobha Hartland 2 - Nad Al Sheba 1 - Dubai - UAE",
+        "latitude": null,
+        "longitude": null,
+        "description": "Luxury apartment located in a prestigious district with city views and various amenities.",
+        "raw_source_text": null,
+        "agent_name": "Sobha Group",
+        "agency_name": "Sobha Group",
+        "phone_number": null,
+        "email": null,
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": [
+            {
+                "name": "Completion date",
+                "value": "IV quarter, 2027"
+            },
+            {
+                "name": "Distance to sea",
+                "value": "1.8 km"
+            },
+            {
+                "name": "Distance to city center",
+                "value": "6.5 km"
+            },
+            {
+                "name": "Property class",
+                "value": "Luxury real estate"
+            }
+        ]
+    },
+    {
+        "listing_id": "515687",
+        "title": "Apartment in Mina Al Arab, Ras Al Khaimah, UAE 1 bedroom, 88.4 sq.m.",
+        "listing_url": "https://emirates.estate/property/o515687/",
+        "property_type": "Apartment",
+        "listing_type": "For Sale",
+        "price": 1820000.0,
+        "currency": "AED",
+        "bedrooms": "1",
+        "bedroom_type": "Private",
+        "bathrooms": "1",
+        "area": 88.4,
+        "area_unit": "m²",
+        "location": "Mina Al Arab, Ras Al Khaimah, UAE",
+        "city": "Ras Al Khaimah",
+        "community": "Mina Al Arab",
+        "address": "Mina Al Arab, Ras Al Khaimah, UAE",
+        "latitude": null,
+        "longitude": null,
+        "description": "Offering you a first-mover advantage. At Quattro Del Mar, your bridge to island elegance awaits. Within this serene enclave on Hayat Island, Mina Al Arab, Ras Al Khaimah, discover a world where living spaces vary from intimate 413 square feet studios to grand 3-bedroom townhouses spanning over 3000 square feet. Each residence offers unique touches, such as private balconies and access to exclusive amenities like our yacht inspired beach club. This tranquil waterside retreat promises seamless connectivity to vibrant lifestyles and the untouched beauty of beachfront living.",
+        "raw_source_text": null,
+        "agent_name": "Muhammad Shanik",
+        "agency_name": "The One Properties",
+        "phone_number": null,
+        "email": "https://emirates.estate/property/o515687/#contact",
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": []
+    },
+    {
+        "listing_id": "517650",
+        "title": "Apartment in THE BEACH RESIDENCES in Al Marjan Island, Ras Al Khaimah, UAE",
+        "listing_url": "https://emirates.estate/property/o517650/",
+        "property_type": "Apartment",
+        "listing_type": "Sale",
+        "price": 1747180.0,
+        "currency": "AED",
+        "bedrooms": "1",
+        "bedroom_type": "Entire Place",
+        "bathrooms": "1",
+        "area": 89.8,
+        "area_unit": "m²",
+        "location": "Al Marjan Island, Ras Al Khaimah, UAE",
+        "city": "Ras Al Khaimah",
+        "community": "Al Marjan Island",
+        "address": "The Beach Residences - Al Marjan Island - Jazeerat Al Marjan - Ras al Khaimah - UAE",
+        "latitude": null,
+        "longitude": null,
+        "description": "The Beach Residences at Al Marjan Island is your stylish beach-side retreat exuding abundant elegance. Offering 412 generously sized apartments and 11 charming townhouses, all designed with a contemporary twist with a laid-back beach feel.",
+        "raw_source_text": null,
+        "agent_name": "Muhammad Shanik",
+        "agency_name": "The One Properties",
+        "phone_number": null,
+        "email": null,
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": [
+            {
+                "name": "Living Space",
+                "value": "89.8 m²"
+            },
+            {
+                "name": "To Sea",
+                "value": "100 m"
+            },
+            {
+                "name": "To City Center",
+                "value": "27 km"
+            },
+            {
+                "name": "Completion Date",
+                "value": "IV quarter, 2026"
+            },
+            {
+                "name": "Amenities",
+                "value": "Indoor Gym, Outdoor Gym, Spa, Paddle Court, BBQ Area, Infinity Pool, Kids Pool, Yoga Lawn, Restaurant, Cabanas"
+            },
+            {
+                "name": "Payment Plan",
+                "value": "5% On reservation, 15% On SPA Signing, 6.25% (8 times), 30% Upon construction completion"
+            }
+        ]
+    },
+    {
+        "listing_id": "518399",
+        "title": "Penthouse in Mina Al Arab, Ras Al Khaimah, UAE",
+        "listing_url": "https://emirates.estate/property/o518399/",
+        "property_type": "Penthouse",
+        "listing_type": "sale",
+        "price": 2859000.0,
+        "currency": "AED",
+        "bedrooms": "2",
+        "bedroom_type": "whole",
+        "bathrooms": "N/A",
+        "area": 143.3,
+        "area_unit": "sq.m.",
+        "location": "Mina Al Arab",
+        "city": "Ras Al Khaimah",
+        "community": "N/A",
+        "address": "N/A",
+        "latitude": null,
+        "longitude": null,
+        "description": "URBAN ISLAND ELEGANCE ON RAHA ISLAND. EDGE, Raha Island’s premier development, epitomizes luxury where upscale living meets the tranquility of island life.",
+        "raw_source_text": "URBAN ISLAND ELEGANCE ON RAHA ISLAND",
+        "agent_name": "Muhammad Shanik",
+        "agency_name": "The One Properties",
+        "phone_number": null,
+        "email": null,
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": [
+            {
+                "name": "Living space",
+                "value": "143.3 m²"
+            },
+            {
+                "name": "View",
+                "value": "Sea view"
+            },
+            {
+                "name": "Amenities",
+                "value": "Lounge / Club house, Skating area & Kids Club, Outdoor kids' area, Lounge & bar, Pool, Indoor & Outdoor Gym"
+            },
+            {
+                "name": "Payment Plan",
+                "value": "10% Down Payment, 50% During Construction, 40% On Completion, 2% Land registration waiver"
+            }
+        ]
+    },
+    {
+        "listing_id": "579871",
+        "title": "Apartment in Al Hamra Village, Ras Al Khaimah, UAE",
+        "listing_url": "https://emirates.estate/property/o579871/",
+        "property_type": "Apartment",
+        "listing_type": "for_sale",
+        "price": 1250000.0,
+        "currency": "AED",
+        "bedrooms": "1",
+        "bedroom_type": "entire",
+        "bathrooms": "1",
+        "area": 60.4,
+        "area_unit": "m²",
+        "location": "Al Hamra Village, Ras Al Khaimah",
+        "city": "Ras Al Khaimah",
+        "community": "Al Hamra Village",
+        "address": "Al Hamra Village, Ras Al Khaimah, UAE",
+        "latitude": null,
+        "longitude": null,
+        "description": "One Bedroom apartment, upgraded and furnished, located on the 6th floor with lagoon view. Near by Wynn Casino.",
+        "raw_source_text": null,
+        "agent_name": "Muhammad Shanik",
+        "agency_name": "The One Properties",
+        "phone_number": null,
+        "email": null,
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": [
+            {
+                "name": "ID",
+                "value": "579871"
+            },
+            {
+                "name": "Seller",
+                "value": "Muhammad Shanik"
+            },
+            {
+                "name": "Seller Company",
+                "value": "The One Properties"
+            },
+            {
+                "name": "Unit Floor",
+                "value": "6th floor"
+            },
+            {
+                "name": "View",
+                "value": "Lagoon View"
+            },
+            {
+                "name": "Rented",
+                "value": "Yes"
+            },
+            {
+                "name": "Nearby",
+                "value": "Wynn Casino"
+            }
+        ]
+    },
+    {
+        "listing_id": "610267",
+        "title": "Duplex in Dubai Marina, UAE",
+        "listing_url": "https://emirates.estate/property/o610267/",
+        "property_type": "Duplex",
+        "listing_type": "sale",
+        "price": 4646000.0,
+        "currency": "AED",
+        "bedrooms": "1",
+        "bedroom_type": "entire",
+        "bathrooms": "1",
+        "area": 123.7,
+        "area_unit": "m²",
+        "location": "Dubai Marina",
+        "city": "Dubai",
+        "community": "Dubai Marina",
+        "address": "Dubai Marina",
+        "latitude": null,
+        "longitude": null,
+        "description": "Recently listed with fam Properties Rove Home Located in the heart of Dubai Marina is where active living meets modern convenience. Enjoy as energetic lifestyle surrounded by trendy caffes, shops and entertainment options all within reach. Developed by IRTH. Right next to Marina Mall. JBR Beach is a 10-minute walk, and the DMCC Metro Station is only a 5 minute stroll. Apartments are selling Fully Furnished which makes Project perfect option for Short Term Rentals with High ROI same as End Users.",
+        "raw_source_text": "Duplex in Dubai Marina, UAE 1 bedroom, 123.7 sq.m. № 610267\n4 646 000 AED\n",
+        "agent_name": "Firas Al Msaddi",
+        "agency_name": "FAM Properties",
+        "phone_number": "+971-48372372",
+        "email": "cc@famproperties.com",
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": [
+            {
+                "name": "Completion Date",
+                "value": "Q2-2027"
+            },
+            {
+                "name": "Facilities",
+                "value": "Convertible Indoor Infinity Pool, Multi Sensory Wellness Pods, Fully Furnished Apartments, Short Term Rentals"
+            }
+        ]
+    },
+    {
+        "listing_id": "637591",
+        "title": "Townhouse in DAMAC Hills (Akoya by DAMAC), Dubai, UAE",
+        "listing_url": "https://emirates.estate/property/o637591/",
+        "property_type": "Townhouse",
+        "listing_type": null,
+        "price": 1550000.0,
+        "currency": "AED",
+        "bedrooms": "3",
+        "bedroom_type": null,
+        "bathrooms": "3",
+        "area": 178.74,
+        "area_unit": "m²",
+        "location": "DAMAC Hills (Akoya by DAMAC)",
+        "city": "Dubai",
+        "community": null,
+        "address": null,
+        "latitude": null,
+        "longitude": null,
+        "description": "EVA Real Estate is pleased to offer you a stunning Townhouse in Camelia at Damac Hills 2. This exclusive development offers a wide range of beautifully designed villas, surrounded by lush greenery and stunning views.",
+        "raw_source_text": null,
+        "agent_name": "Elvira Sharshenalieva",
+        "agency_name": "EVA Real Estate LLC",
+        "phone_number": null,
+        "email": null,
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": []
+    },
+    {
+        "listing_id": "637688",
+        "title": "Villa in Dubai South (Dubai World Central), UAE 3 bedrooms, 142.04 sq.m.",
+        "listing_url": "https://emirates.estate/property/o637688/",
+        "property_type": "Villa",
+        "listing_type": "for_sale",
+        "price": 2000000.0,
+        "currency": "AED",
+        "bedrooms": "3",
+        "bedroom_type": "whole_place",
+        "bathrooms": "4",
+        "area": 142.04,
+        "area_unit": "m²",
+        "location": "Dubai South (Dubai World Central)",
+        "city": "Dubai",
+        "community": "Dubai South",
+        "address": "Dubai World Central",
+        "latitude": null,
+        "longitude": null,
+        "description": "EVA Real Estate is excited to offer this well-priced three-bedroom villa for sale in Greenview 2 Expo Golf Villas, Dubai South. The villa comprises of 3 bedrooms, a maid's room, 4 bathrooms, and 2 parking spaces, and offers various amenities including a fitness center, jogging trails, kids park, and more. Connectivity to key locations in Dubai is also highlighted.",
+        "raw_source_text": "",
+        "agent_name": "Elvira Sharshenalieva",
+        "agency_name": "EVA Real Estate LLC",
+        "phone_number": null,
+        "email": null,
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": [
+            {
+                "name": "Price per m²",
+                "value": "14000 AED"
+            },
+            {
+                "name": "Living space",
+                "value": "1529.44 sq. ft"
+            },
+            {
+                "name": "Amenities",
+                "value": "Basketball Court, BBQ Areas, Community Hall, Fitness Centre, Gardens and Parks, Jogging Trails, Kids Park, Running Track, Skating Track, Spa and Sauna, Tennis Courts"
+            }
+        ]
+    },
+    {
+        "listing_id": "637839",
+        "title": "Apartment in Al Marjan Island, Ras Al Khaimah, UAE",
+        "listing_url": "https://emirates.estate/property/o637839/",
+        "property_type": "Apartment",
+        "listing_type": "Sale",
+        "price": 2200000.0,
+        "currency": "AED",
+        "bedrooms": "1",
+        "bedroom_type": "Entire home",
+        "bathrooms": "2",
+        "area": 81.38,
+        "area_unit": "sq.m.",
+        "location": "Al Marjan Island, Ras Al Khaimah",
+        "city": "Ras Al Khaimah",
+        "community": "Al Marjan Island",
+        "address": "",
+        "latitude": null,
+        "longitude": null,
+        "description": "EVA Real Estate LLC is delighted to offer you this stunning one-bedroom apartment for sale in Nikki Beach Residences. Property Details: – 1 Bedroom – 2 Bathrooms – Fully Fitted Kitchen – Balcony – Unfurnished – Built in Wardrobes – Walk in Closet. Amenities: • Barbecue Area • Beach Access • Children's Play Area • Prime location • Pool & Gym • 24*7 Security. Nikki Beach Residences provides a wide range of opulent amenities to meet all of your needs.",
+        "raw_source_text": "",
+        "agent_name": "Elvira Sharshenalieva",
+        "agency_name": "EVA Real Estate LLC",
+        "phone_number": "",
+        "email": "",
+        "data_quality": "complete",
+        "extraction_notes": [],
+        "extra": [
+            {
+                "name": "Image URL",
+                "value": "https://s3.emirates.estate/p/z5oanhi4pyop35al8zlw/sffv0/xsn6xzb19omd/6cffjhkmy33y9o0beb/ah2o9w0qmi/7d1226707c2a2c8c2e7307b0121a5a99_890x440.jpg"
+            },
+            {
+                "name": "Property ID",
+                "value": "637839"
+            },
+            {
+                "name": "Seller ORN",
+                "value": "25800"
+            }
+        ]
+    }
+]
