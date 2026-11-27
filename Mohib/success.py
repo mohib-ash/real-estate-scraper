@@ -47,7 +47,7 @@ def extract_property(url: str) -> PropertyListing | None:
                 }
             ],
         )
-        if not result or not result.json:
+        if not result or not result.model_dump_json():
             return None
         return PropertyListing.model_validate(result.model_dump_json())
     except Exception as e:
